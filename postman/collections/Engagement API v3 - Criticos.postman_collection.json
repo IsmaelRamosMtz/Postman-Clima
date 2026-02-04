@@ -1,0 +1,5361 @@
+{
+  "info": {
+    "_postman_id": "3405b9f4-9eae-495d-a520-8caf6eed8f05",
+    "name": "Engagement API v3 - Criticos",
+    "description": "Colección completa con TODOS los endpoints de la API v3 de Engagement",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Commons",
+      "item": [
+        {
+          "name": "GET optionals - Obtener opcionales",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "ee734249-9b24-4907-9b2f-5d8c300c053e",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "f32ee9a0-dbd3-4dad-a6a1-57ccf1074760",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals/list/{{survey_id}}?page=1&term=",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals",
+                "list",
+                "{{survey_id}}"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "term",
+                  "value": ""
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET optionals - Buscador",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "2353a6da-2d79-4ec1-9b3c-8e949d1cd28c",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "831d9389-2eab-40d4-8ab1-22862b71ebab",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals/list/{{survey_id}}?page=1&term=Resid",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals",
+                "list",
+                "{{survey_id}}"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "term",
+                  "value": "Resid"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST optionals - Creacion de opcional (Lista)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "fbc428f7-ae94-45b4-8f6d-32d8d6adb616",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "let body;\r",
+                  "try { body = pm.response.json(); }\r",
+                  "catch (e) { console.warn('No es JSON:', pm.response.text()); return; }\r",
+                  "\r",
+                  "// Log completo para ver qué trae\r",
+                  "console.log('Respuesta completa:', body);\r",
+                  "\r",
+                  "// Si el id viene en otro lugar, ajústalo aquí:\r",
+                  "const id =\r",
+                  "   body.id ||\r",
+                  "  body.data?.id ||\r",
+                  "  body.result?.id ||\r",
+                  "  body.optional?.id ||\r",
+                  "  body.payload?.id;\r",
+                  "\r",
+                  "if (!id) {\r",
+                  "  console.warn('No se encontró id; revisa la consola para ver la estructura');\r",
+                  "  return;\r",
+                  "}\r",
+                  "\r",
+                  "pm.environment.set('optional_id_list', id); // o _numeric / _date según el request\r",
+                  "console.log('ID guardado:', id);"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "9c53f3e5-5be7-478d-8907-0e9ff14894c9",
+                "exec": [
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "1e504998-9499-4259-b959-ecca2f685a8a",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"optional\":{\"name_translate\":{\"es\":\"Lista regresion\"},\"input_type\":\"list\",\"values\":[{\"id\":\"03f9a0eb-60a2-468d-b2a1-b93ed61c9df2\",\"value_translate\":{\"es\":\"Opcion 1 \"},\"is_valid\":1},{\"id\":\"88fba07c-e192-459f-ac2b-aa030c46e24a\",\"value_translate\":{\"es\":\"Opcion 2\"},\"is_valid\":1},{\"id\":\"f961475c-6a76-462c-8395-15f7abc1ef7f\",\"value_translate\":{\"es\":\"Opcion 3\"},\"is_valid\":1}]}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals/create/{{survey_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals",
+                "create",
+                "{{survey_id}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST optionals - Creacion de opcional (Numerico)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "56218fc9-c586-454f-a641-76427d7d1c37",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "let body;\r",
+                  "try { body = pm.response.json(); }\r",
+                  "catch (e) { console.warn('No es JSON:', pm.response.text()); return; }\r",
+                  "\r",
+                  "// Log completo para ver qué trae\r",
+                  "console.log('Respuesta completa:', body);\r",
+                  "\r",
+                  "// Si el id viene en otro lugar, ajústalo aquí:\r",
+                  "const id =\r",
+                  "    body.id ||\r",
+                  "  body.data?.id ||\r",
+                  "  body.result?.id ||\r",
+                  "  body.optional?.id ||\r",
+                  "  body.payload?.id;\r",
+                  "\r",
+                  "if (!id) {\r",
+                  "  console.warn('No se encontró id; revisa la consola para ver la estructura');\r",
+                  "  return;\r",
+                  "}\r",
+                  "\r",
+                  "pm.environment.set('optional_id_numeric', id);\r",
+                  "console.log('ID guardado:', id);"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "bd154b78-4684-4747-910d-f04fd9fa6df1",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"optional\":{\"name_translate\":{\"es\":\"Numerico regresion\"},\"input_type\":\"number\", \"min_value\": 0, \"max_value\": 100000}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals/create/{{survey_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals",
+                "create",
+                "{{survey_id}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST optionals - Creacion de opcional (Date)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "225f74b2-bd6a-47a7-99eb-721a5f056534",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "let body;\r",
+                  "try { body = pm.response.json(); }\r",
+                  "catch (e) { console.warn('No es JSON:', pm.response.text()); return; }\r",
+                  "\r",
+                  "// Log completo para ver qué trae\r",
+                  "console.log('Respuesta completa:', body);\r",
+                  "\r",
+                  "// Si el id viene en otro lugar, ajústalo aquí:\r",
+                  "const id =\r",
+                  "    body.id ||\r",
+                  "  body.data?.id ||\r",
+                  "  body.result?.id ||\r",
+                  "  body.optional?.id ||\r",
+                  "  body.payload?.id;\r",
+                  "\r",
+                  "if (!id) {\r",
+                  "  console.warn('No se encontró id; revisa la consola para ver la estructura');\r",
+                  "  return;\r",
+                  "}\r",
+                  "\r",
+                  "pm.environment.set('optional_id_date', id);\r",
+                  "console.log('ID guardado:', id);"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "31be8a5f-ab0b-475d-afde-31c7f84a7b0c",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"optional\":{\"name_translate\":{\"es\":\"Fecha regresion\"},\"input_type\":\"date\"}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals/create/{{survey_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals",
+                "create",
+                "{{survey_id}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT optionals - Actualizacion opcional (Lista)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "f548d0c7-428a-4afa-b938-4c860fb77708",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "7e7c048c-98b5-4d60-885a-d79694165334",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "PUT",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"optional\":{\"id\":{{optional_id_list}},\"code\":\"lista-regresion-edit\",\"name_translate\":{\"es\":\"Lista regresion edit\"},\"input_type\":\"list\",\"order\":1,\"min_value\":null,\"max_value\":null,\"created_at\":\"07-01-2026\",\"values\":[{\"id\":20573765,\"optional_id\":{{optional_id_list}},\"slug\":\"opcion-3-edit\",\"code\":\"71829320aad3e9d3bbb8ea9d57d8c37b\",\"order_num\":null,\"value_translate\":{\"es\":\"Opcion 3 edit\"},\"is_valid\":1},{\"id\":20573764,\"optional_id\":{{optional_id_list}},\"slug\":\"opcion-2\",\"code\":\"5f2583cd9abebac7c3f9fc3a199cd217\",\"order_num\":null,\"value_translate\":{\"es\":\"Opcion 2\"},\"is_valid\":1},{\"id\":20573763,\"optional_id\":{{optional_id_list}},\"slug\":\"opcion-1\",\"code\":\"31bd233d2a0f19c520acd424c2fba0e8\",\"order_num\":null,\"value_translate\":{\"es\":\"Opcion 1 \"},\"is_valid\":1}]}}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals/{{optional_id_list}}/update/{{survey_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals",
+                "{{optional_id_list}}",
+                "update",
+                "{{survey_id}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT optionals - Actualizacion opcional (Numerico)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "bcaa5bde-54e7-4f85-8654-1a8572a8923f",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "40f1cf5c-c7f6-425d-b982-0c2a4acd6708",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "PUT",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"optional\":{\"id\":{{optional_id_numeric}},\"code\":\"numerico-regresion\",\"name_translate\":{\"es\":\"Numerico regresion edit\"},\"input_type\":\"number\",\"order\":1,\"min_value\":\"0\",\"max_value\":100,\"created_at\":\"07-01-2026\",\"values\":[]}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals/{{optional_id_numeric}}/update/{{survey_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals",
+                "{{optional_id_numeric}}",
+                "update",
+                "{{survey_id}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT optionals - Actualizacion opcional (Date)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "96e02239-d4b8-47f2-ac0a-eacb694c1f53",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "d77e0541-94d7-406a-bc6a-53afb52210a3",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "PUT",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"optional\":{\"id\":{{optional_id_date}},\"code\":\"fecha-regresion\",\"name_translate\":{\"es\":\"Fecha regresion edit\"},\"input_type\":\"date\",\"order\":1,\"min_value\":null,\"max_value\":null,\"created_at\":\"07-01-2026\",\"values\":[]}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals/{{optional_id_date}}/update/{{survey_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals",
+                "{{optional_id_date}}",
+                "update",
+                "{{survey_id}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET optionals - Descarga de opcionales",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "25e59806-ca04-4d5a-823e-5d29bb1a8fbd",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "517210a7-9a16-4449-9415-cf40d831c4f9",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals/download/{{survey_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals",
+                "download",
+                "{{survey_id}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET optionals - Template de opcionales",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "5f8cb9a7-e6c4-4c4f-9eda-becc4de3d2f1",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "af75eaeb-f51e-491c-b92b-76c203a8d8f3",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "body": {
+              "mode": "file",
+              "file": {}
+            },
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals_bulk/{{survey_id}}/create_template",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals_bulk",
+                "{{survey_id}}",
+                "create_template"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST optionals - Carga de opcionales excel",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "088b20dc-8ca3-4bba-a603-7a4363a97e78",
+                "exec": [
+                  "const fail = (title, msg) => {\r",
+                  "    console.error(`❌ ${title}: ${msg}`);\r",
+                  "    pm.expect.fail(`${title}: ${msg}`);\r",
+                  "};\r",
+                  "\r",
+                  "// Status\r",
+                  "pm.test(\"Status 200\", () => {\r",
+                  "    if (pm.response.code !== 200) {\r",
+                  "        fail(\"Status incorrecto\", `Se recibió ${pm.response.code}`);\r",
+                  "    }\r",
+                  "});\r",
+                  "\r",
+                  "// JSON válido\r",
+                  "let body;\r",
+                  "pm.test(\"Respuesta es JSON\", () => {\r",
+                  "    try {\r",
+                  "        body = pm.response.json();\r",
+                  "    } catch {\r",
+                  "        fail(\"Formato inválido\", \"La respuesta no es JSON\");\r",
+                  "    }\r",
+                  "});\r",
+                  "\r",
+                  "// Success = true\r",
+                  "pm.test(\"Success true\", () => {\r",
+                  "    if (!body.success) {\r",
+                  "        fail(\"Success false\", body.message || \"Sin mensaje\");\r",
+                  "    }\r",
+                  "});\r",
+                  "\r",
+                  "// Parámetros obligatorios\r",
+                  "pm.test(\"Parámetros obligatorios\", () => {\r",
+                  "    const required = [\r",
+                  "        \"categoria-unidad\"\r",
+                  "    ];\r",
+                  "\r",
+                  "    const missing = required.filter(p => !body.optionals?.[p]);\r",
+                  "\r",
+                  "    if (missing.length) {\r",
+                  "        fail(\r",
+                  "            \"Parámetros faltantes\",\r",
+                  "            missing.join(\", \")\r",
+                  "        );\r",
+                  "    }\r",
+                  "});\r",
+                  "\r",
+                  "console.log(\"✅ Todos los tests pasaron correctamente\");\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "8ff28ef7-5a14-47ff-ba6f-0102edd92301",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                  "type": "file",
+                  "src": "engagement_optionals postman.xlsx"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals_bulk/{{survey_id}}/create",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals_bulk",
+                "{{survey_id}}",
+                "create"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE optionals - Eliminar opcional (Lista)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "d15848f1-43db-43b8-8dc9-b64ebc61fe78",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "58d07cab-30ff-4d3f-b9c1-3fd09623611d",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals/{{optional_id_list}}/update/{{survey_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals",
+                "{{optional_id_list}}",
+                "update",
+                "{{survey_id}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE optionals - Eliminar opcional (Numeric)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "a32be07a-9f86-448c-9778-268d42377465",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "90919263-ec3e-4603-a5d7-0128647dae77",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals/{{optional_id_numeric}}/update/{{survey_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals",
+                "{{optional_id_numeric}}",
+                "update",
+                "{{survey_id}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE optionals - Eliminar opcional (Date)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "67ce3619-ec3f-4d8b-9e80-478abf611a0e",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "e6e96295-7377-44ec-a661-d547d0604ea3",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/demographic/engagement/optionals/{{optional_id_date}}/update/{{survey_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "demographic",
+                "engagement",
+                "optionals",
+                "{{optional_id_date}}",
+                "update",
+                "{{survey_id}}"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "02e10f92-09cf-4b49-b43a-2c12c7d897e0"
+    },
+    {
+      "name": "Engagement - Monitoreo",
+      "item": [
+        {
+          "name": "POST Monitoreo - Enviar invitacion",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "e7aa7886-fef4-47cf-9e18-746e92a082b5",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "    \r",
+                  "    pm.expect(body.total_sends)\r",
+                  "    .to.eql(1)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "})\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "a07f5eaa-d05e-4d96-aed1-ad935bc4d057",
+                "exec": [
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "726faa28-44db-483d-af09-20ee1a9a14b4",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"communication\":{\"email_type\":\"welcome_email_clima\",\"type\":\"people\",\"selected_all\":false,\"selected\":[{{user_to_delete}}],\"message\":{\"id\":42826,\"subject\":{\"en\":\"Welcome to the Clima Survey\",\"es\":\"Bienvenido a la encuesta de Clima\",\"fr\":\"Bienvenue sur le Climate Survey\",\"pt\":\"Bem-vindo à Pesquisa de Clima\"},\"title\":{\"en\":\"Hello, Welcome to the Clima process\",\"es\":\"Hola, Bienvenido al proceso de Clima\",\"fr\":\"Bonjour, bienvenue dans le processus Clima\",\"pt\":\"Olá, Bem-vindo ao processo Clima\"},\"content\":{\"en\":\"Dear, please answer the Clima Laboral survey that will allow to know the perception of the collaborators regarding the company\",\"es\":\"Estimados, porfavor responder la encuesta de Clima Laboral que permitirá conocer la percepción de los colaboradores respecto a la empresa\",\"fr\":\"Cher, répondez à l’enquête Clima Laboral qui permettra de connaître la perception des collaborateurs à l’égard de la société.\",\"pt\":\"Caro, responda à pesquisa Clima Laboral que permitirá conhecer a percepção dos colaboradores em relação à empresa\"},\"footer\":{\"en\":\"To access the platform, go to <a href='https://app.rankmi.com'>https://app.rankmi.com</a> with your username and password\",\"es\":\"Para acceder a la plataforma, ingresa a <a href='https://app.rankmi.com'>https://app.rankmi.com</a> con tu usuario y contraseña\",\"fr\":\"Pour accéder à la plate-forme, allez à <a href='https://app.rankmi.com'>https://app.rankmi.com</a> avec votre nom d'utilisateur et votre mot de passe\",\"pt\":\"Para acessar a plataforma, acesse <a href='https://app.rankmi.com'>https://app.rankmi.com</a> com seu nome de usuário e senha\"},\"survey_button_text\":{\"en\":\"Click here for the Survey\",\"es\":\"Contestar la encuesta\",\"fr\":\"Répondre à l'enquête\",\"pt\":\"Pesquisa de respostas\"},\"survey_button_enabled\":true,\"message_template_id\":1,\"survey_button_url\":\"https://app.rankmi.com\",\"image_links\":{},\"enterprise_logo_enabled\":true,\"rankmi_logo_enabled\":true},\"skip_selected\":[],\"search_term\":\"\",\"filters\":{\"condition\":\"and\",\"statuses\":[{\"input\":\"state\",\"value\":\"unstarted\",\"operator\":\"eq\",\"type\":\"list\"}]}}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/actions/send-message?area_id={{area_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "actions",
+                "send-message"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Buscador",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "3de38a20-3ac3-48b5-a3fe-f30a5e669765",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "    \r",
+                  "    pm.expect(body.can_admin_process)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.per_page)\r",
+                  "    .to.eql(\"10\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.current_page)\r",
+                  "    .to.eql(\"1\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.total_pages)\r",
+                  "    .to.eql(1)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "  pm.expect(body.total_objects)\r",
+                  "    .to.eql(4)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "    pm.expect(body).to.have.property(\"data\");\r",
+                  "    pm.expect(body.data, \"data debe ser array con items\").to.be.an(\"array\").that.is.not.empty;\r",
+                  "\r",
+                  "    // Validar propiedades en cada elemento del array data\r",
+                  "    const expectedKeys = [\"area\", \"avatar\", 'email_status', 'full_name', 'key', 'position', 'status', 'survey_user_id', 'token', 'user_id'];\r",
+                  "\r",
+                  "    body.data.forEach((item, index) => {\r",
+                  "        // Verificar que el elemento tiene todas las claves requeridas\r",
+                  "        pm.expect(item, `Elemento ${index} en data debe tener todas las propiedades requeridas`)\r",
+                  "            .to.include.all.keys(expectedKeys)\r",
+                  "/*         console.log('item:', item, 'index:', index);\r",
+                  " */    });\r",
+                  "});\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "8574eb47-3858-4879-a900-01bfbe1607a8",
+                "exec": [
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "0753f81b-ade9-4203-8ccb-aa60fddc91fe",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "Accept-Language",
+                "value": "es-MX,es;q=0.9,en-US;q=0.8,en;q=0.7"
+              },
+              {
+                "key": "Accept-Encoding",
+                "value": "gzip, deflate, br, zstd"
+              },
+              {
+                "key": "Cache-Control",
+                "value": "no-cache"
+              },
+              {
+                "key": "Pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "If-Modified-Since",
+                "value": "0"
+              },
+              {
+                "key": "AppID",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "X-Client-Version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "Origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "key": "Sec-Fetch-Dest",
+                "value": "empty"
+              },
+              {
+                "key": "Sec-Fetch-Mode",
+                "value": "cors"
+              },
+              {
+                "key": "Sec-Fetch-Site",
+                "value": "same-site"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"filters\":{\"search_term\":\"Ramo\",\"page\":1}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/list/people?area_id={{area_id}}&num_page=1&per_page=10",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "list",
+                "people"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                },
+                {
+                  "key": "num_page",
+                  "value": "1"
+                },
+                {
+                  "key": "per_page",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Estadísticas de encuesta",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "53c39d0e-33e9-4694-b102-6ed321966581",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Estructura y tipos correctos\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.can_admin_process)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.people_monitoring_available)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  " \r",
+                  "  pm.expect(body).to.have.property(\"data\");\r",
+                  "  pm.expect(body.data).to.have.all.keys(\"total\", \"unstarted\", \"in_process\", \"finished\");\r",
+                  "  [\"total\", \"unstarted\", \"in_process\", \"finished\"].forEach(k => {\r",
+                  "    pm.expect(body.data[k]).to.be.a(\"number\");\r",
+                  "  });\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Consistencia de totales\", () => {\r",
+                  "  const { data } = pm.response.json();\r",
+                  "  pm.expect(data.total).to.eql(data.unstarted + data.in_process + data.finished);\r",
+                  " \r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "b367e808-9d4f-45a4-8a61-525aa1b5cf07",
+                "exec": [
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "2b8f2066-d724-4e14-8758-6e2ea682aa6f",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"filters\":{}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/counters/statuses?area_id={{area_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "counters",
+                "statuses"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Lista de personas",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "a88dda7f-022e-4324-a6ab-3f2b90c878e6",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "        .to.eql(true)\r",
+                  "        .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.can_admin_process)\r",
+                  "        .to.eql(true)\r",
+                  "        .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.per_page)\r",
+                  "        .to.eql(\"10\")\r",
+                  "        .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.current_page)\r",
+                  "        .to.eql(\"1\")\r",
+                  "        .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.total_pages)\r",
+                  "        .to.eql(32)\r",
+                  "        .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "    pm.expect(body.total_objects).to.satisfy((value) => {\r",
+                  "        return (value === 314 || value === 320) && typeof value === \"number\";\r",
+                  "    });\r",
+                  "\r",
+                  "    pm.expect(body).to.have.property(\"data\");\r",
+                  "    pm.expect(body.data, \"data debe ser array con items\").to.be.an(\"array\").that.is.not.empty;\r",
+                  "\r",
+                  "    // Validar propiedades en cada elemento del array data\r",
+                  "    const expectedKeys = [\"area\", \"avatar\", 'email_status', 'full_name', 'key', 'position', 'status', 'survey_user_id', 'token', 'user_id'];\r",
+                  "\r",
+                  "    body.data.forEach((item, index) => {\r",
+                  "        // Verificar que el elemento tiene todas las claves requeridas\r",
+                  "        pm.expect(item, `Elemento ${index} en data debe tener todas las propiedades requeridas`)\r",
+                  "            .to.include.all.keys(expectedKeys)\r",
+                  "/*             console.log('item:',item, 'index:', index);\r",
+                  " */    });\r",
+                  "});\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "bc9260c2-9283-450d-bcb4-f948156d287a",
+                "exec": [
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "d78a725c-13f8-4d3c-820e-0c4f59c8137e",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"filters\":{}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/list/people?area_id={{area_id}}&num_page=1&per_page=10",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "list",
+                "people"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                },
+                {
+                  "key": "num_page",
+                  "value": "1"
+                },
+                {
+                  "key": "per_page",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Lista de áreas",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "b6808f40-9906-4152-b4c8-5852a1b2fbfd",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "  pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "    \r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "    \r",
+                  "    pm.expect(body.can_admin_process)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.per_page)\r",
+                  "    .to.eql(\"10\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.current_page)\r",
+                  "    .to.eql(\"1\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.total_pages)\r",
+                  "    .to.eql(1)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "  pm.expect(body.total_objects)\r",
+                  "    .to.eql(7)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "    \r",
+                  "    pm.expect(body).to.have.property(\"data\");\r",
+                  "    pm.expect(body.data, \"data debe ser array con items\").to.be.an(\"array\").that.is.not.empty;\r",
+                  "    \r",
+                  "    // Validar propiedades en cada elemento del array data\r",
+                  "    const expectedKeys = [\"area_code\", \"area_id\", 'area_name', 'finished', 'in_process', 'key', 'percentage', 'show_details', 'total_users', 'unstarted'];\r",
+                  "    \r",
+                  "    body.data.forEach((item, index) => {\r",
+                  "        // Verificar que el elemento tiene todas las claves requeridas\r",
+                  "        pm.expect(item, `Elemento ${index} en data debe tener todas las propiedades requeridas`)\r",
+                  "            .to.include.all.keys(expectedKeys)\r",
+                  "/*             console.log('item:',item, 'index:', index);\r",
+                  " */    });\r",
+                  "});\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "b66a379c-d8f4-4464-bfa2-aa062cf4eece",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"filters\":{}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/list/areas?area_id={{area_id}}&num_page=1&per_page=10",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "list",
+                "areas"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                },
+                {
+                  "key": "num_page",
+                  "value": "1"
+                },
+                {
+                  "key": "per_page",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Exportar personas (Reporte)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "45654724-9e0d-4b24-bc64-fd79dce20086",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.url)\r",
+                  "    .to.include(\"https://s3.us-west-2.amazonaws.com\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.async)\r",
+                  "    .to.eql(false)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "d0b86129-d26e-4c3e-8473-5103420345af",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"filters\":{\"condition\":\"and\"}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/list/people?area_id={{area_id}}&format_dump=xls",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "list",
+                "people"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                },
+                {
+                  "key": "format_dump",
+                  "value": "xls"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Exportar areas (Reporte)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "fbfd273d-1514-4e4d-857e-c03f9dc5fa76",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "     pm.expect(body.url)\r",
+                  "    .to.include(\"https://s3.us-west-2.amazonaws.com\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "1e8e4892-b09c-4e9f-9069-1b7a137acd9c",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer  {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"filters\":{}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/list/areas?area_id={{area_id}}&format_dump=xls",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "list",
+                "areas"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                },
+                {
+                  "key": "format_dump",
+                  "value": "xls"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Exportar áreas por jerarquías (Reporte)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "1150e538-dcfe-4459-94ad-4a9ca9dcf487",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "     pm.expect(body.url)\r",
+                  "    .to.include(\"https://s3.us-west-2.amazonaws.com\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "98ac502a-6da9-4d82-bb4a-98f5c1af86e5",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/list/export_areas_by_hierarchies?area_id={{area_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "list",
+                "export_areas_by_hierarchies"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Filtro",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "9d30c86e-cf6e-4d6b-96ed-9e2df5355b9d",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "        .to.eql(true)\r",
+                  "        .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.can_admin_process)\r",
+                  "        .to.eql(true)\r",
+                  "        .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.per_page)\r",
+                  "        .to.eql(\"10\")\r",
+                  "        .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.current_page)\r",
+                  "        .to.eql(\"1\")\r",
+                  "        .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.total_pages)\r",
+                  "        .to.eql(2)\r",
+                  "        .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "    pm.expect(body.total_objects).to.satisfy((value) => {\r",
+                  "        return (value === 11 || value === 14) && typeof value === \"number\";\r",
+                  "    });\r",
+                  "\r",
+                  "    pm.expect(body).to.have.property(\"data\");\r",
+                  "    pm.expect(body.data, \"data debe ser array con items\").to.be.an(\"array\").that.is.not.empty;\r",
+                  "\r",
+                  "    // Validar propiedades en cada elemento del array data\r",
+                  "    const expectedKeys = [\"key\", \"token\", 'user_id', 'survey_user_id', 'avatar', 'full_name', 'area', 'position', 'status', 'email_status'];\r",
+                  "\r",
+                  "    body.data.forEach((item, index) => {\r",
+                  "        // Verificar que el elemento tiene todas las claves requeridas\r",
+                  "        pm.expect(item, `Elemento ${index} en data debe tener todas las propiedades requeridas`)\r",
+                  "            .to.include.all.keys(expectedKeys)\r",
+                  "/*         console.log('item:', item, 'index:', index);\r",
+                  " */    });\r",
+                  "});\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "7dbe93bb-a771-4d4d-9c04-829bd77996e6",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"filters\":{\"search_term\":\"\",\"page\":1,\"condition\":\"or\",\"statuses\":[{\"input\":\"state\",\"value\":\"unstarted\",\"operator\":\"eq\",\"type\":\"list\"}]}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/list/people?area_id={{area_id}}&num_page=1&per_page=10",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "list",
+                "people"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                },
+                {
+                  "key": "num_page",
+                  "value": "1"
+                },
+                {
+                  "key": "per_page",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Estado 'unstarted'",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "d61b36ad-74b7-4863-b1f6-3c5b9bb8ae9a",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "pm.test(\"Validación de parámetros JSON\", () => {",
+                  "    const body = pm.response.json();",
+                  "",
+                  "    // Validar propiedades del objeto principal",
+                  "    pm.expect(body.success)",
+                  "    .to.eql(true)",
+                  "    .and.to.be.a(\"boolean\");",
+                  "    ",
+                  "    pm.expect(body.can_admin_process)",
+                  "    .to.eql(true)",
+                  "    .and.to.be.a(\"boolean\");",
+                  "",
+                  "    pm.expect(body.per_page)",
+                  "    .to.eql(\"10\")",
+                  "    .and.to.be.a(\"string\");",
+                  "",
+                  "    pm.expect(body.current_page)",
+                  "    .to.eql(\"1\")",
+                  "    .and.to.be.a(\"string\");",
+                  "",
+                  "    pm.expect(body.total_pages)",
+                  "    .to.eql(1)",
+                  "    .and.to.be.a(\"number\");",
+                  "",
+                  "  pm.expect(body.total_objects)",
+                  "    .to.eql(1)",
+                  "    .and.to.be.a(\"number\");",
+                  "",
+                  "    pm.expect(body).to.have.property(\"data\");",
+                  "    pm.expect(body.data, \"data debe ser array con items\").to.be.an(\"array\").that.is.not.empty;",
+                  "",
+                  "    // Validar propiedades en cada elemento del array data",
+                  "    const expectedKeys = [\"key\", \"token\", 'user_id', 'survey_user_id', 'avatar', 'full_name', 'area', 'position', 'status', 'email_status'];",
+                  "",
+                  "    body.data.forEach((item, index) => {",
+                  "        // Verificar que el elemento tiene todas las claves requeridas",
+                  "        pm.expect(item, `Elemento ${index} en data debe tener todas las propiedades requeridas`)",
+                  "            .to.include.all.keys(expectedKeys)",
+                  "      /*   console.log('item:', item, 'index:', index); */",
+                  "    });",
+                  "});",
+                  "",
+                  "pm.test(\"Verificar que el usuario GERARDO DANIEL MANUELLI Esta en estado 'unstarted\", () => {",
+                  "    const body = pm.response.json();",
+                  "    const usuario = body.data.find(user => user.full_name === \"GERARDO DANIEL MANUELLI\");",
+                  "    const user_status = usuario.status.text",
+                  "    pm.expect(user_status)",
+                  "    .to.eql('unstarted')",
+                  "",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "a1825478-9972-4163-9d6e-80933a732984",
+                "exec": [
+                  "const delay_to_run_script = pm.environment.get(\"DELAY_TO_RUN_SCRIPT\");\r",
+                  "\r",
+                  "if (delay_to_run_script && delay_to_run_script > 0) {\r",
+                  "    console.log(`⏳ Esperando ${delay_to_run_script} ms antes de enviar...`);\r",
+                  "    setTimeout(() => {\r",
+                  "      /*   console.log(\"✅ Delay completado\"); */\r",
+                  "    }, delay_to_run_script);\r",
+                  "} /* else {\r",
+                  "    console.log(\"⚠️  No hay delay configurado o es 0, continuando...\");\r",
+                  "} */"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "f0144f9e-0fad-43d0-bfc5-e9486f67b933",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"filters\":{\"search_term\":\"GERARDO DANIEL MANUELLI \",\"page\":1}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/list/people?area_id={{area_id}}&num_page=1&per_page=10",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "list",
+                "people"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                },
+                {
+                  "key": "num_page",
+                  "value": "1"
+                },
+                {
+                  "key": "per_page",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Re-abrir encuesta",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "40f0b305-6f0d-4596-9858-9e6d62d62db3",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.count)\r",
+                  "    .to.eql(1)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "4978bb29-7cec-49bb-a2a5-57a375cb3af0",
+                "exec": [
+                  "const delay_to_run_script = pm.environment.get(\"DELAY_TO_RUN_SCRIPT\");\r",
+                  "\r",
+                  "if (delay_to_run_script && delay_to_run_script > 0) {\r",
+                  "    console.log(`⏳ Esperando ${delay_to_run_script} ms antes de enviar...`);\r",
+                  "    setTimeout(() => {\r",
+                  "      /*   console.log(\"✅ Delay completado\"); */\r",
+                  "    }, delay_to_run_script);\r",
+                  "} else {\r",
+                  "  /*   console.log(\"⚠️  No hay delay configurado o es 0, continuando...\"); */\r",
+                  "}"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "75a4e0bb-2d46-430d-90d8-dc918c6c2052",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"communication\":{\"selected_all\":false,\"selected\":[{{user_finished}}],\"skip_selected\":[],\"search_term\":\"\",\"filters\":{}}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/actions/reopen_completed_surveys?area_id={{area_id_users_finished}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "actions",
+                "reopen_completed_surveys"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id_users_finished}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Estado 'In progress'",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "c9daa0f1-4ce2-4f3d-ad77-1d7b03264dc7",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "    \r",
+                  "    pm.expect(body.can_admin_process)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.per_page)\r",
+                  "    .to.eql(\"10\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.current_page)\r",
+                  "    .to.eql(\"1\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.total_pages)\r",
+                  "    .to.eql(1)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "  pm.expect(body.total_objects)\r",
+                  "    .to.eql(2)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "    pm.expect(body).to.have.property(\"data\");\r",
+                  "    pm.expect(body.data, \"data debe ser array con items\").to.be.an(\"array\").that.is.not.empty;\r",
+                  "\r",
+                  "    // Validar propiedades en cada elemento del array data\r",
+                  "    const expectedKeys = [\"key\", \"token\", 'user_id', 'survey_user_id', 'avatar', 'full_name', 'area', 'position', 'status', 'email_status'];\r",
+                  "\r",
+                  "    body.data.forEach((item, index) => {\r",
+                  "        // Verificar que el elemento tiene todas las claves requeridas\r",
+                  "        pm.expect(item, `Elemento ${index} en data debe tener todas las propiedades requeridas`)\r",
+                  "            .to.include.all.keys(expectedKeys)\r",
+                  "/*         console.log('item:', item, 'index:', index);\r",
+                  " */    });\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Verificar que el usuario HERALDO SEBASTIAN GUTIERREZ Esta en estado 'in_process'\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "    const usuario = body.data.find(user => user.full_name === \"HERALDO SEBASTIAN GUTIERREZ\");\r",
+                  "    const user_status = usuario.status.text\r",
+                  "    pm.expect(user_status)\r",
+                  "    .to.eql('in_process')\r",
+                  "\r",
+                  "})\r",
+                  "\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "60faed17-747f-4442-b0ac-a38db6a9e455",
+                "exec": [
+                  "const delay_to_run_script = pm.environment.get(\"DELAY_TO_RUN_SCRIPT\");\r",
+                  "\r",
+                  "if (delay_to_run_script && delay_to_run_script > 0) {\r",
+                  "    console.log(`⏳ Esperando ${delay_to_run_script} ms antes de enviar...`);\r",
+                  "    setTimeout(() => {\r",
+                  "    /*     console.log(\"✅ Delay completado\"); */\r",
+                  "    }, delay_to_run_script);\r",
+                  "} else {\r",
+                  "   /*  console.log(\"⚠️  No hay delay configurado o es 0, continuando...\"); */\r",
+                  "}"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "90ea0a8b-0a5a-4ef5-8d70-2a46dcf4a0fc",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"filters\":{\"search_term\":\"\",\"page\":1}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/list/people?area_id={{area_id_users_finished}}&num_page=1&per_page=10",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "list",
+                "people"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id_users_finished}}"
+                },
+                {
+                  "key": "num_page",
+                  "value": "1"
+                },
+                {
+                  "key": "per_page",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Enviar recordatorio",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "a1d7a0a8-ca23-4b71-b485-56ec1a0ff0c3",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "    \r",
+                  "    pm.expect(body.total_sends)\r",
+                  "    .to.eql(1)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "730f01b0-34aa-441b-9efd-751a0045ea71",
+                "exec": [
+                  "const delay_to_run_script = pm.environment.get(\"DELAY_TO_RUN_SCRIPT\");\r",
+                  "\r",
+                  "if (delay_to_run_script && delay_to_run_script > 0) {\r",
+                  "    console.log(`⏳ Esperando ${delay_to_run_script} ms antes de enviar...`);\r",
+                  "    setTimeout(() => {\r",
+                  "       /*  console.log(\"✅ Delay completado\"); */\r",
+                  "    }, delay_to_run_script);\r",
+                  "} else {\r",
+                  "   /*  console.log(\"⚠️  No hay delay configurado o es 0, continuando...\"); */\r",
+                  "}"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "aa4a7451-5182-4266-ac9a-d0d56f659637",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"communication\":{\"email_type\":\"remainder_email_clima\",\"type\":\"people\",\"selected_all\":false,\"selected\":[{{user_finished}}],\"message\":{\"id\":42826,\"subject\":{\"en\":\"Welcome to the Clima Survey\",\"es\":\"Bienvenido a la encuesta de Clima\",\"fr\":\"Bienvenue sur le Climate Survey\",\"pt\":\"Bem-vindo à Pesquisa de Clima\"},\"title\":{\"en\":\"Hello, Welcome to the Clima process\",\"es\":\"Hola, Bienvenido al proceso de Clima\",\"fr\":\"Bonjour, bienvenue dans le processus Clima\",\"pt\":\"Olá, Bem-vindo ao processo Clima\"},\"content\":{\"en\":\"Dear, please answer the Clima Laboral survey that will allow to know the perception of the collaborators regarding the company\",\"es\":\"Estimados, porfavor responder la encuesta de Clima Laboral que permitirá conocer la percepción de los colaboradores respecto a la empresa\",\"fr\":\"Cher, répondez à l’enquête Clima Laboral qui permettra de connaître la perception des collaborateurs à l’égard de la société.\",\"pt\":\"Caro, responda à pesquisa Clima Laboral que permitirá conhecer a percepção dos colaboradores em relação à empresa\"},\"footer\":{\"en\":\"To access the platform, go to <a href='https://app.rankmi.com'>https://app.rankmi.com</a> with your username and password\",\"es\":\"Para acceder a la plataforma, ingresa a <a href='https://app.rankmi.com'>https://app.rankmi.com</a> con tu usuario y contraseña\",\"fr\":\"Pour accéder à la plate-forme, allez à <a href='https://app.rankmi.com'>https://app.rankmi.com</a> avec votre nom d'utilisateur et votre mot de passe\",\"pt\":\"Para acessar a plataforma, acesse <a href='https://app.rankmi.com'>https://app.rankmi.com</a> com seu nome de usuário e senha\"},\"survey_button_text\":{\"en\":\"Click here for the Survey\",\"es\":\"Contestar la encuesta\",\"fr\":\"Répondre à l'enquête\",\"pt\":\"Pesquisa de respostas\"},\"survey_button_enabled\":true,\"message_template_id\":1,\"survey_button_url\":\"https://app.rankmi.com\",\"image_links\":{},\"enterprise_logo_enabled\":true,\"rankmi_logo_enabled\":true},\"skip_selected\":[],\"search_term\":\"Gera\",\"filters\":{\"condition\":\"and\",\"statuses\":[{\"input\":\"state\",\"value\":\"unstarted\",\"operator\":\"eq\",\"type\":\"list\"}]}}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/actions/send-message?area_id={{area_id_users_finished}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "actions",
+                "send-message"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id_users_finished}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Finalizar encuestas",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "11d0b79b-8e2c-42ee-a965-ef26052f1155",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.count)\r",
+                  "    .to.eql(1)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "    \r",
+                  "     pm.expect(body.count).to.satisfy((value) => {\r",
+                  "        return (value === 1 || value === 4) && typeof value === \"number\";\r",
+                  "    });\r",
+                  "\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "ef0bc28d-bc3c-4f28-b231-255e8f39c8c4",
+                "exec": [
+                  "const delay_to_run_script = pm.environment.get(\"DELAY_TO_RUN_SCRIPT\");\r",
+                  "\r",
+                  "if (delay_to_run_script && delay_to_run_script > 0) {\r",
+                  "    console.log(`⏳ Esperando ${delay_to_run_script} ms antes de enviar...`);\r",
+                  "    setTimeout(() => {\r",
+                  "       /*  console.log(\"✅ Delay completado\"); */\r",
+                  "    }, delay_to_run_script);\r",
+                  "} else {\r",
+                  " /*    console.log(\"⚠️  No hay delay configurado o es 0, continuando...\"); */\r",
+                  "}"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "fdc5bb00-478a-42b0-a675-6fc083ce0afd",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-length",
+                "value": "0"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/actions/finalize_completed_surveys",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "actions",
+                "finalize_completed_surveys"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Estado 'Finished'",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "c9daa0f1-4ce2-4f3d-ad77-1d7b03264dc7",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "    \r",
+                  "    pm.expect(body.can_admin_process)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.per_page)\r",
+                  "    .to.eql(\"10\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.current_page)\r",
+                  "    .to.eql(\"1\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.total_pages)\r",
+                  "    .to.eql(1)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "  pm.expect(body.total_objects)\r",
+                  "    .to.eql(2)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "    pm.expect(body).to.have.property(\"data\");\r",
+                  "    pm.expect(body.data, \"data debe ser array con items\").to.be.an(\"array\").that.is.not.empty;\r",
+                  "\r",
+                  "    // Validar propiedades en cada elemento del array data\r",
+                  "    const expectedKeys = [\"key\", \"token\", 'user_id', 'survey_user_id', 'avatar', 'full_name', 'area', 'position', 'status', 'email_status'];\r",
+                  "\r",
+                  "    body.data.forEach((item, index) => {\r",
+                  "        // Verificar que el elemento tiene todas las claves requeridas\r",
+                  "        pm.expect(item, `Elemento ${index} en data debe tener todas las propiedades requeridas`)\r",
+                  "            .to.include.all.keys(expectedKeys)\r",
+                  "       /*  console.log('item:', item, 'index:', index); */\r",
+                  "    });\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Verificar que el usuario HERALDO SEBASTIAN GUTIERREZ Esta en estado 'finished'\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "    const usuario = body.data.find(user => user.full_name === \"HERALDO SEBASTIAN GUTIERREZ\");\r",
+                  "    const user_status = usuario.status.text\r",
+                  "    pm.expect(user_status)\r",
+                  "    .to.eql('finished')\r",
+                  "\r",
+                  "})\r",
+                  "\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "24220822-8e39-47f0-8498-3c2d0b20bd20",
+                "exec": [
+                  "const delay_to_run_script = pm.environment.get(\"DELAY_TO_RUN_SCRIPT\");\r",
+                  "\r",
+                  "if (delay_to_run_script && delay_to_run_script > 0) {\r",
+                  "    console.log(`⏳ Esperando ${delay_to_run_script} ms antes de enviar...`);\r",
+                  "    setTimeout(() => {\r",
+                  "     /*    console.log(\"✅ Delay completado\"); */\r",
+                  "    }, delay_to_run_script);\r",
+                  "} else {\r",
+                  "   /*  console.log(\"⚠️  No hay delay configurado o es 0, continuando...\"); */\r",
+                  "}"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "7e5db6e5-5bad-4bc0-a20c-388234e6266d",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"filters\":{\"search_term\":\"\",\"page\":1}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/list/people?area_id={{area_id_users_finished}}&num_page=1&per_page=10",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "list",
+                "people"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id_users_finished}}"
+                },
+                {
+                  "key": "num_page",
+                  "value": "1"
+                },
+                {
+                  "key": "per_page",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Reiniciar encuesta",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "4e096a4c-a4db-4c61-8fdb-f6ff786d20dd",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.reseted_users)\r",
+                  "    .to.eql(1)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "    \r",
+                  "    pm.expect(body.reset_dimension_user_assignments)\r",
+                  "    .to.eql(24)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "    pm.expect(body.reset_dimension_leader_assignments)\r",
+                  "    .to.eql(0)\r",
+                  "    .and.to.be.a(\"number\")\r",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "0136e660-1011-4e65-8fe4-594591db55af",
+                "exec": [
+                  "const delay_to_run_script = pm.environment.get(\"DELAY_TO_RUN_SCRIPT\");\r",
+                  "\r",
+                  "if (delay_to_run_script && delay_to_run_script > 0) {\r",
+                  "    console.log(`⏳ Esperando ${delay_to_run_script} ms antes de enviar...`);\r",
+                  "    setTimeout(() => {\r",
+                  "        console.log(\"✅ Delay completado\");\r",
+                  "    }, delay_to_run_script);\r",
+                  "} /* else {\r",
+                  "    console.log(\"⚠️  No hay delay configurado o es 0, continuando...\");\r",
+                  "} */"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "725d1156-65a7-4fb2-838e-c5e0d3c8e5eb",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"communication\":{\"type\":\"people\",\"selected_all\":false,\"selected\":[{{user_to_delete}}],\"skip_selected\":[],\"search_term\":\"\",\"filters\":{\"condition\":\"and\",\"statuses\":[{\"input\":\"state\",\"value\":\"unstarted\",\"operator\":\"eq\",\"type\":\"list\"}]}}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/actions/reset?area_id={{area_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "actions",
+                "reset"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo- Eliminar acciones",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "be35c3e0-d7b9-4e54-b3a9-ee3e102fc91b",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.deleted_records)\r",
+                  "    .to.eql(1)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "a0158402-0380-49a6-8a16-0367b53ada46",
+                "exec": [
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "ba7eb205-0562-4d8b-9553-ea4ea59229ac",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-88876-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"communication\":{\"type\":\"people\",\"selected_all\":false,\"selected\":{{user_to_delete}},\"skip_selected\":[],\"filters\":{}}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/actions/remove?area_id={{area_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "actions",
+                "remove"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Agregar usuario",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "cc6bc1d8-2a9f-4d58-a489-64a2591cb426",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    pm.expect(body.status).to.eql(\"success\");\r",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "69532d3e-c037-4911-9ff9-c7f628f69ded",
+                "exec": [
+                  "const delay_to_run_script = pm.environment.get(\"DELAY_TO_RUN_SCRIPT\");\r",
+                  "\r",
+                  "if (delay_to_run_script && delay_to_run_script > 0) {\r",
+                  "    console.log(`⏳ Esperando ${delay_to_run_script} ms antes de enviar...`);\r",
+                  "    setTimeout(() => {\r",
+                  "        console.log(\"✅ Delay completado\");\r",
+                  "    }, delay_to_run_script);\r",
+                  "} else {\r",
+                  "    console.log(\"⚠️  No hay delay configurado o es 0, continuando...\");\r",
+                  "}"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "2c79ff23-560f-49ff-ab70-b873b4766229",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"selected_users\":[\"a5ea7b10-d787-4bcd-8b17-88749b087d86\"],\"selected_all\":false,\"elastic_query\":{\"search\":\"GERARDO DANIEL MANUELLI\",\"filters\":{\"bool\":{\"filter\":{\"term\":{\"account.active\":true}},\"must\":{\"bool\":{}}}},\"options\":{\"track_total_hits\":true}},\"total_users\":1,\"skip_users\":[]}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/survey/{{survey_id}}/add_to_survey",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "survey",
+                "{{survey_id}}",
+                "add_to_survey"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Lista de areas",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "297ab4fc-221a-4b93-914e-8f823be5a3c1",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    pm.expect(body).to.have.property(\"children\")\r",
+                  "     pm.expect(body.children, \"children debe ser array con items\").to.be.an(\"array\").that.is.not.empty;\r",
+                  "\r",
+                  "    const expectedKeys = [\"id\", \"name\", 'description', 'code', 'parent_area_id', 'parent_area_name', 'children_count', 'total_collaborators'];\r",
+                  "\r",
+                  "    body.children.forEach((item, index) => {\r",
+                  "        pm.expect(item, `Elemento ${index} en children debe tener todas las propiedades requeridas`)\r",
+                  "            .to.include.all.keys(expectedKeys)\r",
+                  "      /*   console.log('item:', item, 'index:', index); */\r",
+                  "    });\r",
+                  "}); \r",
+                  "\r",
+                  "pm.test(\"Verificar que el area 'Sin area' exista y obtener su id\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "    const area = body.children.find(areaName => areaName.name === \"Sin área\");\r",
+                  "    const areaId = area.id\r",
+                  "\r",
+                  "   pm.environment.set('area_to_delete_from_hierachy', areaId); // o _numeric / _date según el request\r",
+                  "})\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "1b6787b1-1a97-4beb-850f-e290111b053c",
+                "exec": [
+                  "const delay_to_run_script = pm.environment.get(\"DELAY_TO_RUN_SCRIPT\");\r",
+                  "\r",
+                  "if (delay_to_run_script && delay_to_run_script > 0) {\r",
+                  "    console.log(`⏳ Esperando ${delay_to_run_script} ms antes de enviar...`);\r",
+                  "    setTimeout(() => {\r",
+                  "        console.log(\"✅ Delay completado\");\r",
+                  "    }, delay_to_run_script);\r",
+                  "} else {\r",
+                  "    console.log(\"⚠️  No hay delay configurado o es 0, continuando...\");\r",
+                  "}"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "380ea44e-84b3-4db9-ac2e-4020bc36e856",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"parent_area_id\":null}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/enterprise/areas/survey/{{survey_token}}/hierarchy/parents",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "enterprise",
+                "areas",
+                "survey",
+                "{{survey_token}}",
+                "hierarchy",
+                "parents"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Agregar a area correspondiente",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "ef4800f7-3f89-47ed-b137-11681823c6cb",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    \r",
+                  "    pm.expect(body).to.have.property(\"deleted_areas\")\r",
+                  "     pm.expect(body.deleted_areas, \"children debe ser array con items\").to.be.an(\"array\").that.is.not.empty;\r",
+                  "\r",
+                  "    const expectedKeys = [\"id\",'parent_area_id', \"name\", 'code', 'enterprise_id', 'created_at', 'updated_at', 'custom_group', 'comparator_name', 'segment_base', , 'field_name', 'company_area_1', 'company_area_2', 'enterprise_process_id', 'survey_id', 'slug', 'leader_id', 'description', 'verificator_id', 'evaluable', 'calibration_finished', 'default_no_area', 'current_shard'];\r",
+                  "\r",
+                  "    body.deleted_areas.forEach((item, index) => {\r",
+                  "        pm.expect(item, `Elemento ${index} en children debe tener todas las propiedades requeridas`)\r",
+                  "            .to.include.all.keys(expectedKeys)\r",
+                  "        /* console.log('item:', item, 'index:', index); */\r",
+                  "    });\r",
+                  "\r",
+                  "    \r",
+                  "    pm.expect(body.message)\r",
+                  "    .to.eql(\"Areas actualizada con exito\")\r",
+                  "}); \r",
+                  "\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "f67b6a7d-c135-4bbf-be33-5aa0407fc9a0",
+                "exec": [
+                  "const delay_to_run_script = pm.environment.get(\"DELAY_TO_RUN_SCRIPT\");\r",
+                  "\r",
+                  "if (delay_to_run_script && delay_to_run_script > 0) {\r",
+                  "    console.log(`⏳ Esperando ${delay_to_run_script} ms antes de enviar...`);\r",
+                  "    setTimeout(() => {\r",
+                  "        console.log(\"✅ Delay completado\");\r",
+                  "    }, delay_to_run_script);\r",
+                  "} else {\r",
+                  "    console.log(\"⚠️  No hay delay configurado o es 0, continuando...\");\r",
+                  "}"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "42dd42bd-7ebe-466d-be04-b0d44a1e4d75",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"areas_id\":[{{area_to_delete_from_hierachy}}],\"parent_area_id\":null,\"users_area_id\":{{area_id}}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/enterprise/areas/survey/{{survey_token}}/hierarchy/delete_areas",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "enterprise",
+                "areas",
+                "survey",
+                "{{survey_token}}",
+                "hierarchy",
+                "delete_areas"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST Monitoreo - Estado 'for_inviting'",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "d61b36ad-74b7-4863-b1f6-3c5b9bb8ae9a",
+                "exec": [
+                  "pm.test(\"Status es 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validación de parámetros JSON\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "\r",
+                  "    // Validar propiedades del objeto principal\r",
+                  "    pm.expect(body.success)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "    \r",
+                  "    pm.expect(body.can_admin_process)\r",
+                  "    .to.eql(true)\r",
+                  "    .and.to.be.a(\"boolean\");\r",
+                  "\r",
+                  "    pm.expect(body.per_page)\r",
+                  "    .to.eql(\"10\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.current_page)\r",
+                  "    .to.eql(\"1\")\r",
+                  "    .and.to.be.a(\"string\");\r",
+                  "\r",
+                  "    pm.expect(body.total_pages)\r",
+                  "    .to.eql(1)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "  pm.expect(body.total_objects)\r",
+                  "    .to.eql(1)\r",
+                  "    .and.to.be.a(\"number\");\r",
+                  "\r",
+                  "    pm.expect(body).to.have.property(\"data\");\r",
+                  "    pm.expect(body.data, \"data debe ser array con items\").to.be.an(\"array\").that.is.not.empty;\r",
+                  "\r",
+                  "    // Validar propiedades en cada elemento del array data\r",
+                  "    const expectedKeys = [\"key\", \"token\", 'user_id', 'survey_user_id', 'avatar', 'full_name', 'area', 'position', 'status', 'email_status'];\r",
+                  "\r",
+                  "    body.data.forEach((item, index) => {\r",
+                  "        // Verificar que el elemento tiene todas las claves requeridas\r",
+                  "        pm.expect(item, `Elemento ${index} en data debe tener todas las propiedades requeridas`)\r",
+                  "            .to.include.all.keys(expectedKeys)\r",
+                  "        /* console.log('item:', item, 'index:', index); */\r",
+                  "    });\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Verificar que el usuario GERARDO DANIEL MANUELLI Esta en estado 'for_inviting\", () => {\r",
+                  "    const body = pm.response.json();\r",
+                  "    const usuario = body.data.find(user => user.full_name === \"GERARDO DANIEL MANUELLI\");\r",
+                  "    const user_status = usuario.status.text\r",
+                  "    pm.expect(user_status)\r",
+                  "    .to.eql('for_inviting')\r",
+                  "\r",
+                  "})\r",
+                  "\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "prerequest",
+              "script": {
+                "id": "a1825478-9972-4163-9d6e-80933a732984",
+                "exec": [
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "id": "f5210ee4-a16a-4f03-ad2f-07a25a783a9d",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "application/json, text/plain, */*"
+              },
+              {
+                "key": "accept-language",
+                "value": "es-419,es;q=0.9"
+              },
+              {
+                "key": "appid",
+                "value": "{{appid}}"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer {{jwt}}"
+              },
+              {
+                "key": "cache-control",
+                "value": "no-cache"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "if-modified-since",
+                "value": "0"
+              },
+              {
+                "key": "origin",
+                "value": "https://af1qa2app.rankmi.dev"
+              },
+              {
+                "key": "pragma",
+                "value": "no-cache"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "x-client-version",
+                "value": "hotfix/RKM-87264-af1qa2"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"filters\":{\"search_term\":\"GERARDO DANIEL MANUELLI \",\"page\":1}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/v3/engagement/monitoring/survey//{{survey_token}}/list/people?area_id={{area_id}}&num_page=1&per_page=10",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "v3",
+                "engagement",
+                "monitoring",
+                "survey",
+                "",
+                "{{survey_token}}",
+                "list",
+                "people"
+              ],
+              "query": [
+                {
+                  "key": "area_id",
+                  "value": "{{area_id}}"
+                },
+                {
+                  "key": "num_page",
+                  "value": "1"
+                },
+                {
+                  "key": "per_page",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "id": "92be2fab-77b7-49f3-9e56-b7f65af66c2e"
+    }
+  ],
+  "variable": [
+    {
+      "id": "5346dea5-1c45-4019-a35a-124a529fed56",
+      "key": "base_url",
+      "value": "https://api.rankmi.com",
+      "type": "string"
+    },
+    {
+      "id": "36c19e80-723f-4b99-af32-62dd87a518c0",
+      "key": "token",
+      "value": "your_jwt_token_here",
+      "type": "string"
+    },
+    {
+      "id": "b6d92fd0-85d1-4589-9829-423bb300a4c1",
+      "key": "refresh_token",
+      "value": "your_refresh_token_here",
+      "type": "string"
+    },
+    {
+      "id": "564af692-7234-4d01-b9f4-cd145764b6c3",
+      "key": "enterprise_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "id": "b274692e-bfba-4ab2-9019-794e9c99538e",
+      "key": "process_id",
+      "value": "123",
+      "type": "string"
+    },
+    {
+      "id": "9f15a1f3-0619-4b48-ad6d-38099860ef8c",
+      "key": "survey_id",
+      "value": "456",
+      "type": "string"
+    },
+    {
+      "id": "19dfef1b-4ca5-407d-ab35-405d87f749e6",
+      "key": "survey_token",
+      "value": "abc123",
+      "type": "string"
+    },
+    {
+      "id": "a1e9dc80-3651-46e1-9575-3a6ff09d550c",
+      "key": "area_id",
+      "value": "789",
+      "type": "string"
+    },
+    {
+      "id": "3af74f54-62a6-4c71-8625-17e852edc17c",
+      "key": "dimension_id",
+      "value": "101",
+      "type": "string"
+    },
+    {
+      "id": "98ef9363-76d7-4eda-a472-5ad035d5cee8",
+      "key": "commitment_id",
+      "value": "112",
+      "type": "string"
+    },
+    {
+      "id": "067b84de-9068-4b31-a27d-a326fd3be69c",
+      "key": "user_id",
+      "value": "456",
+      "type": "string"
+    },
+    {
+      "id": "400525f0-b94e-4d3c-acfd-b41de21f7ce8",
+      "key": "page_survey_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "id": "03f93997-520f-4942-b3d1-f970c740ed2b",
+      "key": "survey_message_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "id": "44d98e1e-6e68-4be7-bf61-528a95f67781",
+      "key": "domain_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "id": "5c4d7eeb-7433-47f0-8517-da95834cb38b",
+      "key": "evaluation_type_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "id": "b6844d70-f40e-43ff-b1fd-48f3b83959a8",
+      "key": "parent_dimension_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "id": "47ccad51-3fa4-493d-8057-fcaa4605ed12",
+      "key": "plan_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "id": "b253c951-55e6-4875-ab0e-af7aaf637724",
+      "key": "file_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "id": "6b29cf21-57a2-458f-810d-d69b8edc08e0",
+      "key": "evaluable_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "id": "1f9df6c5-35a4-4159-aba2-1ce9b076403c",
+      "key": "folder_token",
+      "value": "folder123",
+      "type": "string"
+    },
+    {
+      "id": "1dc7af58-9577-495b-95c7-2ba2fcd5d362",
+      "key": "enterprise_process_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "id": "b6e08dd8-c176-4324-8727-f31cdccc6605",
+      "key": "instructions_use_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "id": "d8c01c99-6cfc-4a7a-97a1-79f3ed6011a2",
+      "key": "report_export_id",
+      "value": "1",
+      "type": "string"
+    },
+    {
+      "id": "dddc81bb-42f9-4066-a51e-2043f89d1c9a",
+      "key": "resource",
+      "value": "engagement_survey",
+      "type": "string"
+    }
+  ]
+}
